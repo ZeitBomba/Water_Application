@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">WaterApplication</string>
+<!--    Bottom navigation bar titles-->
+    <string name="title_home">Home</string>
+    <string name="title_graph">Graph</string>
+    <string name="title_logs">Logs</string>
+    <string name="title_manual">Manual</string>
+<!--    Log empty message-->
+    <string name="empty_logs">No logs available to show</string>
+</resources>

@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/water_gradient_bg"
+    tools:context=".ui.home.HomeFragment">
+
+    <!-- Existing views -->
+    <TextView
+        android:id="@+id/bluetoothStatusTv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="25dp"
+        android:text="Bluetooth status"
+        android:textColor="#0047AB"
+        android:textSize="24sp"
+        android:shadowColor="#023020"
+        android:shadowDx="2.5"
+        android:shadowDy="2.5"
+        android:shadowRadius="5"
+        android:fontFamily="@font/open_sans"/>
+
+    <ImageView
+        android:id="@+id/bluetoothIv"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_below="@id/bluetoothStatusTv"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="30dp"
+        android:src="@drawable/ic_bluetooth_off" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/turnOnBtn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="#F9F6EE"
+        android:layout_below="@id/bluetoothIv"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="30dp"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:background="@drawable/button_background_with_shadow_green"
+        android:text="TURN ON BLUETOOTH" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/turnOffBtn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:textColor="#F9F6EE"
+        android:background="@drawable/button_background_with_shadow_red"
+        android:text="TURN OFF BLUETOOTH"
+        android:layout_below="@id/turnOnBtn"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="20dp" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/openBluetoothSettingsBtn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="#F9F6EE"
+        android:background="@drawable/button_background_with_shadow"
+        android:text="Open Bluetooth Settings"
+        android:layout_below="@id/turnOffBtn"
+        android:layout_centerHorizontal="true"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:layout_marginTop="20dp" />
+
+<!--Hidden elements:    -->
+    <Button
+        android:id="@+id/discoverableBtn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/turnOffBtn"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp"
+        android:text="Make Discoverable"
+        android:visibility="gone" />
+
+    <Button
+        android:id="@+id/pairedBtn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/discoverableBtn"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp"
+        android:text="Show Paired Devices"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/pairedTv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/pairedBtn"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="20dp"
+        android:text="Paired Devices"
+        android:visibility="gone" />
+<!--Hidden elements:    -->
+
+    <TextView
+        android:id="@+id/control_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/openBluetoothSettingsBtn"
+        android:layout_centerHorizontal="true"
+        android:textColor="#ffcf40"
+        android:textSize="24sp"
+        android:shadowColor="#023020"
+        android:shadowDx="2.5"
+        android:shadowDy="2.5"
+        android:shadowRadius="5"
+        android:text="Water Pump Control"
+        android:fontFamily="@font/open_sans"
+        android:layout_marginTop="50dp" />
+
+    <Button
+        android:id="@+id/button_send_1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/control_text"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="25dp"
+        android:backgroundTint="@android:color/holo_green_dark"
+        android:text="ON" />
+
+    <Button
+        android:id="@+id/button_send_0"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="OFF"
+        android:layout_below="@id/button_send_1"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp"
+        android:backgroundTint="@android:color/holo_red_dark" />
+
+</RelativeLayout>

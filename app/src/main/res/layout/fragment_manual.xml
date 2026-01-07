@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/dark_blue_gradient"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+<!--        &lt;!&ndash; Example ImageView &ndash;&gt;-->
+<!--        <ImageView-->
+<!--            android:id="@+id/manual_image_1"-->
+<!--            android:layout_width="0dp"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:contentDescription="Manual Image"-->
+<!--            app:layout_constraintTop_toTopOf="parent"-->
+<!--            app:layout_constraintStart_toStartOf="parent"-->
+<!--            app:layout_constraintEnd_toEndOf="parent"-->
+<!--            app:layout_constraintWidth_default="percent"-->
+<!--            app:layout_constraintWidth_percent="0.8" />-->
+
+        <!-- Example TextView -->
+        <TextView
+            android:id="@+id/introduction_text"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:gravity="center_horizontal"
+            android:paddingTop="8dp"
+            android:text="User Manual"
+            android:textSize="32sp"
+            android:textColor="#F9F6EE"
+            app:layout_constraintEnd_toEndOf="@+id/textView6"
+            app:layout_constraintStart_toStartOf="@+id/textView6"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintWidth_default="percent"
+            app:layout_constraintWidth_percent="0.8" />
+
+        <TextView
+            android:id="@+id/textView7"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:paddingTop="8dp"
+            android:text="Home:"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#F9F6EE"
+            app:layout_constraintBottom_toTopOf="@+id/textView6"
+            app:layout_constraintEnd_toEndOf="@+id/textView6"
+            app:layout_constraintStart_toStartOf="@+id/textView6"
+            app:layout_constraintTop_toBottomOf="@+id/introduction_text"
+            app:layout_constraintWidth_default="percent"
+            app:layout_constraintWidth_percent="0.8" />
+
+        <TextView
+            android:id="@+id/textView6"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="144dp"
+            android:paddingTop="8dp"
+            android:text="In this menu, you will find the following buttons:\n\nTURN ON BLUETOOTH\nTURN OFF BLUETOOTH\nOPEN BLUETOOTH SETTINGS\nWater Pump Control"
+            android:textSize="16sp"
+            android:textStyle="normal"
+            android:textColor="#F9F6EE"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintWidth_default="percent"
+            app:layout_constraintWidth_percent="0.8" />
+
+        <ImageView
+            android:id="@+id/home_view"
+            android:layout_width="wrap_content"
+            android:layout_height="360dp"
+            android:layout_marginTop="24dp"
+            android:gravity="center_horizontal"
+            app:layout_constraintEnd_toEndOf="@+id/textView6"
+            app:layout_constraintStart_toStartOf="@+id/textView6"
+            app:layout_constraintTop_toBottomOf="@+id/textView6"
+            app:srcCompat="@drawable/home" />
+
+        <TextView
+            android:id="@+id/textView9"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="TURN ON BLUETOOTH: Turns on the Bluetooth\nTURN OFF BLUETOOTH: Turns off the Bluetooth\nOPEN BLUETOOTH SETTINGS: Opens the Bluetooth settings\nWater Pump Control:\nON: Turns the water pump on\nOFF: Turns the water pump off"
+            android:textSize="16sp"
+            android:textColor="#F9F6EE"
+            app:layout_constraintEnd_toEndOf="@+id/textView6"
+            app:layout_constraintHorizontal_bias="0.493"
+            app:layout_constraintStart_toStartOf="@+id/textView6"
+            app:layout_constraintTop_toBottomOf="@+id/home_view" />
+
+            <TextView
+                android:id="@+id/textView10"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="128dp"
+                android:paddingTop="8dp"
+                android:text="Graph:"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#F9F6EE"
+                app:layout_constraintEnd_toEndOf="@+id/textView9"
+                app:layout_constraintHorizontal_bias="0.493"
+                app:layout_constraintStart_toStartOf="@+id/textView9"
+                app:layout_constraintTop_toBottomOf="@+id/textView9"
+                app:layout_constraintWidth_default="percent"
+                app:layout_constraintWidth_percent="0.8" />
+
+        <TextView
+                android:id="@+id/textView11"
+                android:layout_width="0dp"
+                android:layout_height="142dp"
+                android:layout_marginTop="24dp"
+                android:paddingTop="8dp"
+                android:text="In this menu, you will find the Graph.
+                \nThe Graph shows detailed, and real-time time data through the usage of MPAndroidChart.
+                \nThis is conncted to the Arduino via Bluetooth connection through the use of HC-05 Bluetooth module.
+                \nThe blue stands for pressure, red stands for distance, and green stands for flow rate."
+                android:textSize="16sp"
+                android:textStyle="normal"
+                android:textColor="#F9F6EE"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/textView10"
+                app:layout_constraintWidth_default="percent"
+                app:layout_constraintWidth_percent="0.8" />
+
+        <ImageView
+            android:id="@+id/graph_image"
+            android:layout_width="wrap_content"
+            android:layout_height="360dp"
+            android:layout_marginTop="24dp"
+            android:gravity="center_horizontal"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.455"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textView11"
+            app:srcCompat="@drawable/graph" />
+
+        <TextView
+            android:id="@+id/textView12"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="128dp"
+            android:paddingTop="8dp"
+            android:text="Logs:"
+            android:textColor="#F9F6EE"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="@+id/graph_image"
+            app:layout_constraintStart_toEndOf="@+id/graph_image"
+            app:layout_constraintStart_toStartOf="@+id/graph_image"
+            app:layout_constraintTop_toBottomOf="@+id/graph_image"
+            app:layout_constraintWidth_default="percent"
+            app:layout_constraintWidth_percent="0.8" />
+
+        <TextView
+            android:id="@+id/textView13"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:paddingTop="8dp"
+            android:text="In this menu, you will find the Logs.
+\nWhile the Graph shows most of the information visually,
+the Logs show the information in a more detailed, numerical format,
+in which is more accurate in giving exact data compared to the graphical readings."
+            android:textSize="16sp"
+            android:textColor="#F9F6EE"
+            app:layout_constraintEnd_toEndOf="@+id/textView12"
+            app:layout_constraintStart_toStartOf="@+id/textView12"
+            app:layout_constraintTop_toBottomOf="@+id/textView12" />
+
+            <ImageView
+            android:id="@+id/imageView4"
+            android:layout_width="wrap_content"
+            android:layout_height="360dp"
+            android:layout_marginTop="24dp"
+            android:gravity="center_horizontal"
+            app:layout_constraintEnd_toEndOf="@+id/textView13"
+            app:layout_constraintStart_toStartOf="@+id/textView13"
+            app:layout_constraintTop_toBottomOf="@+id/textView13"
+            app:srcCompat="@drawable/log" />
+
+        <TextView
+            android:id="@+id/textView14"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="128dp"
+            android:paddingTop="8dp"
+            android:text="Threshold:"
+            android:textColor="#F9F6EE"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="@+id/imageView4"
+            app:layout_constraintStart_toStartOf="@+id/imageView4"
+            app:layout_constraintTop_toBottomOf="@+id/imageView4"
+            app:layout_constraintWidth_default="percent"
+            app:layout_constraintWidth_percent="0.8" />
+
+        <ImageView
+            android:id="@+id/imageView"
+            android:layout_width="wrap_content"
+            android:layout_height="360dp"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="100dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="@+id/textView14"
+            app:layout_constraintStart_toStartOf="@+id/textView14"
+            app:layout_constraintTop_toBottomOf="@+id/textView14"
+            app:srcCompat="@drawable/bar_meter_for_threshold_drawio" />
+
+
+        <!-- Add more images and texts here as needed -->
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

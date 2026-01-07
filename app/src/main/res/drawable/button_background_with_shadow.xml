@@ -1,0 +1,17 @@
+<!-- res/drawable/button_background_with_shadow.xml -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Shadow layer -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#40000000"/> <!-- semi-transparent black for shadow -->
+            <corners android:radius="8dp"/>
+        </shape>
+    </item>
+    <!-- Button background layer -->
+    <item android:top="4dp" android:left="4dp"> <!-- offset the background to create shadow effect -->
+        <shape android:shape="rectangle">
+            <solid android:color="#FF6200EE"/> <!-- your button color -->
+            <corners android:radius="8dp"/>
+        </shape>
+    </item>
+</layer-list>
